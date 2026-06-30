@@ -1,0 +1,11 @@
+{
+    "handle_path": "P:/VFX_Project_30/2LOUD/Spotlight",
+    "temp_save_path": "H:/Spotlight/_data/backup",
+    "audit_log_path": "data/audit_log.dat",
+    "max_backups": 15,
+    "weekly_save_enabled": true,
+    "user_schedules": {
+        "Admin": 1
+    },
+    "current_username": "Admin"
+}

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+*/__pycache__
+
+*.png
+*.jpg
+*.jpeg
+*.pic
+*.usd
+*.usda
+*.usdc
+*.svg
+*.psd
+
+# Logs and data
+*.log
+*.dataBase
+*.db
+*.dat
+
+*.mel
+*.hdanc
+
+/data
+**/__pycache__
+
+# Ignore Maya 2026 local user preferences only
+programs/MAYA2026/preferences/
+programs/MAYA2026/preferences/**

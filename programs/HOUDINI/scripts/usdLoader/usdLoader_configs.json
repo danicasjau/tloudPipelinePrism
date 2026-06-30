@@ -1,0 +1,78 @@
+{
+  "project": {
+    "projectDirectory": "P:\\VFX_Project_30\\2LOUD\\Spotlight",
+    "houiniCustomBuild": "P:\\VFX_Project_30\\2LOUD\\Spotlight\\00_Pipeline\\Plugins\\tloud\\Scripts\\studioPrograms\\Programs\\HOUDINI",
+    "resources": "P:\\VFX_Project_30\\2LOUD\\Spotlight\\04_Resources",
+    "assetClassList": ["ASSETS", "ENVIRONMENTS", "CHARACTERS"]
+  },
+
+  "toolConfig": {
+    "usdWriteVersion": "7.5"
+  },
+
+  "fileExtension": {
+    "usdAst": ".usda",
+    "usdGeo": ".usdc",
+    "usdMtl": ".usdc",
+    "usdBind": ".usda"
+  },
+
+  "departments": {
+    "mod": "Modeling",
+    "ldv": "LookDev",
+    "rig": "Rigging",
+    "ast": "Asset"
+  },
+
+
+  "products": {
+    "asset": "asset",
+    "geometry": "geometry",
+    "mesh": "mesh",
+    "sculpt": "sculpt",
+    "textures": "textures",
+    "materials": "materials",
+    "binding": "binding"
+  },
+
+  "geometry": {
+    "fileFormats": [".fbx", ".obj", ".abc", ".usd"]
+  },
+
+  "textures": {
+    "albedo": "BaseColor",
+    "metalness": "Metalness",
+    "specRoughness": "Roughness",
+    "normal": "Normal",
+    "height": "Height",
+    "emission": "Emissive",
+    "transmission": "Transmission",
+    "sheenColor": "SheenColor",
+    "sheen": "Sheen",
+    "opacity": "Opacity",
+    "coat": "Coat",
+    "subsurface": "SSS",
+    "displacement": "displacement"
+  },
+
+  "ACES": {
+    "Acescg": "ACEScg",
+    "raw" : "Raw",
+    "sRGB": "srgb_tx"
+  },
+
+  "mtlxShaderInputs": {
+    "base_color": 1,
+    "metalness": 3,
+    "specular_roughness": 6,
+    "coat": 10,
+    "transmission": 19,
+    "sheen": 26,
+    "sheen_color": 27,
+    "subsurface": 29,
+    "subsurface_color": 30,
+    "emission": 34,
+    "emission_color": 35,
+    "normal": 40
+  }
+}

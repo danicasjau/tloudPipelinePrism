@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shelfDocument>
+  <!-- This file contains definitions of shelves, toolbars, and tools.
+ It should not be hand-edited when it is being used by the application.
+ Note, that two definitions of the same element are not allowed in
+ a single file. -->
+
+  <toolshelf name="2LOUD_Shelf" label="2LOUD">
+    <memberTool name="nodeType"/>
+    <memberTool name="nodeParm"/>
+    <memberTool name="usdLoader"/>
+    <memberTool name="assetImporter"/>
+  </toolshelf>
+
+  <tool name="nodeType" label="Node Type" icon="P:/VFX_Project_30/2LOUD/Spotlight/00_Pipeline/Plugins/tloud/Scripts/studioPrograms/Programs/HOUDINI/icons/attributefromstring.svg">
+    <script scriptType="python"><![CDATA[import hou
+
+def run(nodes=None):
+    if nodes is None:
+        nodes = hou.selectedNodes()
+
+    if not nodes:
+        hou.ui.displayMessage("No nodes selected")
+        return
+
+    for node in nodes:
+        node_type = node.type().name()
+        node_name = node.name()
+        print(f"Node Name: {node_name}  Node Type: {node_type}")
+        
+run()]]></script>
+  </tool>
+
+  <tool name="nodeParm" label="Node Param" icon="P:/VFX_Project_30/2LOUD/Spotlight/00_Pipeline/Plugins/tloud/Scripts/studioPrograms/Programs/HOUDINI/icons/parameters.svg">
+    <script scriptType="python"><![CDATA[import hou
+
+sel = hou.selectedNodes()
+
+if not sel:
+    hou.ui.displayMessage("Please select a node.")
+    raise hou.Error("No node selected")
+
+node = sel[0]
+
+print(f"\nParameters for node: {node.path()}\n" + "-" * 40)
+
+for parm in node.parms():
+    name = parm.name()
+    label = parm.description()
+    value = parm.eval()
+    parm_type = parm.parmTemplate().type()
+
+    print(f"{name} | {label} | {parm_type} | {value}")
+]]></script>
+  </tool>
+
+  <tool name="usdLoader" label="USD Loader" icon="P:/VFX_Project_30/2LOUD/Spotlight/00_Pipeline/Plugins/tloud/Scripts/studioPrograms/Programs/HOUDINI/icons/usdconfigure.svg">
+    <script scriptType="python"><![CDATA[toolPath = r"P:\VFX_Project_30\2LOUD\Spotlight\00_Pipeline\Plugins\tloud\Scripts/studioPrograms\Programs\HOUDINI\scripts\usdLoader\usdLoader.py"
+
+with open(toolPath, "r") as f:
+    code = f.read()
+    exec(code)]]></script>
+  </tool>
+
+  <tool name="assetImport" label="Asset Import" icon="P:/VFX_Project_30/2LOUD/Spotlight/00_Pipeline/Plugins/tloud/Scripts/studioPrograms/Programs/HOUDINI/icons/usdconfigure.svg">
+    <script scriptType="python"><![CDATA[toolPath = r"P:\VFX_Project_30\2LOUD\Spotlight\00_Pipeline\Plugins\tloud\Scripts/studioPrograms\Programs\HOUDINI\scripts\usdLoader\assetImport.py"
+
+with open(toolPath, "r") as f:
+    code = f.read()
+    exec(code)]]></script>
+  </tool>
+
+  <tool name="assetImporter" label="Asset Import" icon="PLASMA_App">
+    <script scriptType="python"><![CDATA[toolPath = r"P:\VFX_Project_30\2LOUD\Spotlight\00_Pipeline\Plugins\tloud\Scripts/studioPrograms\Programs\HOUDINI\scripts\usdLoader\assetImport.py"
+
+with open(toolPath, "r") as f:
+    code = f.read()
+    exec(code)]]></script>
+  </tool>
+
+  <tool name="newAssetImport" label="New Asset Import" icon="PLASMA_App">
+    <script scriptType="python"><![CDATA[toolPath = r"P:\VFX_Project_30\2LOUD\Spotlight\00_Pipeline\Plugins\tloud\Scripts/studioPrograms\Programs\HOUDINI\scripts\usdLoader\newAssetImport.py"
+
+with open(toolPath, "r") as f:
+    code = f.read()
+    exec(code)]]></script>
+  </tool>
+</shelfDocument>

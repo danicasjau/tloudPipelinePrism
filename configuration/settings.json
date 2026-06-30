@@ -1,0 +1,32 @@
+{
+    "project": "P:/VFX_Project_30/2LOUD/Spotlight",
+    "usd_install_path": "P:/VFX_Project_30/2LOUD/Spotlight/00_Pipeline/USD/USD_install",
+
+    "root": {
+        "main": "P:/VFX_Project_30/2LOUD/Spotlight",
+        "pipeline": "00_Pipeline",
+        "production": "03_Production",
+        "resources": "04_Resources"
+    },
+
+    "plugins": {
+        "main": "P:/VFX_Project_30/2LOUD/Spotlight/00_Pipeline/Plugins/tloudPipeline",
+        "discord": "P:/VFX_Project_30/2LOUD/Spotlight/00_Pipeline/Plugins/tloudPipeline/Scripts/discord",
+        "dataBase": "P:/VFX_Project_30/2LOUD/Spotlight/00_Pipeline/Plugins/tloudPipeline/Scripts/dataBase",
+        "userManager": "P:/VFX_Project_30/2LOUD/Spotlight/00_Pipeline/Plugins/tloudPipeline/Scripts/userManager"
+    },
+
+    "exportscripts": {
+        "houdinivariants": "P:/VFX_Project_30/2LOUD/Spotlight/00_Pipeline/Plugins/tloudPipeline/Scripts/mayaUsd/variants.py"
+    },
+
+    "software_paths": {
+        "prism_root": "C:/Program Files/Prism2",
+        "prism_pyside": "C:/Program Files/Prism2/PythonLibs/Python3/PySide",
+        "houdini_bin": "C:/Program Files/Side Effects Software/Houdini 21.0.440/bin",
+        "maya_bin": "C:/Program Files/Autodesk/Maya2026/bin",
+        "maya_batch": "P:/VFX_Project_30/2LOUD/Spotlight/00_Pipeline/Plugins/tloudPipeline/programs/MAYA2026/MAYA2026.bat",
+        "nuke_path": "C:/Program Files/Nuke15.2v6",
+        "styles_path": "P:/VFX_Project_30/2LOUD/Spotlight/00_Pipeline/Styles/loudStyle"
+    }
+}

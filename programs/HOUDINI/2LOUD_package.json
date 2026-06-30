@@ -1,0 +1,7 @@
+{
+    "env": [
+        {
+            "HOUDINI_TOOLBAR_PATH": "$PRIMS_JOB/00_Pipeline/Plugins/tloud/Scripts/studioPrograms/Programs/HOUDINI/toolbar"
+        }
+    ]
+}
